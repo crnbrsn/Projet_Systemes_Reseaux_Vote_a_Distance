@@ -6,7 +6,7 @@ Auteurs : BIRSEN Ceren, SALVA Cristian-Tudor.
 
 Système de vote multi-utilisateur écrit en bash et awk, sans base de données :
 création de votes, réponses (éventuellement anonymes), résultats, statistiques en PDF,
-et gestion des accès concurrents avec flock. Le rapport complet est dans `docs/`.
+et gestion des accès concurrents avec flock. 
 
 ## Prérequis
 
