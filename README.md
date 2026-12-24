@@ -51,4 +51,3 @@ et les PDF dans `rapports/`.
 ```
 
 55 tests automatiques, exécutés dans un dossier temporaire sans toucher aux vraies données.
-EOF
